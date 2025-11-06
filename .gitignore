@@ -1,0 +1,5 @@
+streamlit
+*.pkl
+.venv
+*test.pkl
+*train.pkl
